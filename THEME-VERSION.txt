@@ -1,0 +1,4 @@
+PaperMod
+https://github.com/adityatelange/hugo-PaperMod
+Commit: 2ede2cdb9cdbfffdf2419a40d238bc80dd87c227
+MIT license: themes/PaperMod/LICENSE

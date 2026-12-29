@@ -1,0 +1,59 @@
+baseURL: "https://example.github.io/"
+locale: en-us
+title: "PG | Engineering Notes"
+theme: PaperMod
+enableRobotsTXT: true
+buildDrafts: false
+pagination:
+  pagerSize: 8
+taxonomies:
+  category: categories
+  tag: tags
+outputs:
+  home: [HTML, RSS, JSON]
+  section: [HTML, RSS]
+  taxonomy: [HTML, RSS]
+  term: [HTML, RSS]
+params:
+  author: PG
+  description: "Practical notes on software engineering, cloud architecture, AI and technical leadership."
+  defaultTheme: auto
+  disableThemeToggle: false
+  ShowReadingTime: true
+  ShowWordCount: true
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: false
+  ShowRssButtonInSectionTermList: true
+  ShowFullTextinRSS: true
+  mainSections: [posts]
+  homeInfoParams:
+    Title: "Engineering notes."
+    Content: "Build reliable software. Understand the trade-offs. Share what you learn. Explore practical articles on .NET, Azure, System Design, AI Engineering and Engineering Leadership."
+  assets:
+    favicon: "favicon.png"
+menu:
+  main:
+    - name: Articles
+      pageRef: /posts
+      weight: 10
+    - name: Categories
+      pageRef: /categories
+      weight: 20
+    - name: Search
+      pageRef: /search
+      weight: 30
+    - name: About
+      pageRef: /about
+      weight: 40
+    - name: RSS
+      url: "index.xml"
+      weight: 50
+markup:
+  highlight:
+    noClasses: false
+  goldmark:
+    renderer:
+      unsafe: false
